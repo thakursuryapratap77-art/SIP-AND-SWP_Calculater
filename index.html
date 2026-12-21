@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIP and SWP Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>SIP and SWP calculator</h1>
+    <div class="tabs">
+      <button id="sipBtn" aria-pressed="true">SIP (invest)</button>
+      <button id="swpBtn" aria-pressed="false">SWP (withdraw)</button>
+    </div>
+
+    <div class="grid">
+      <section class="card" id="inputs"></section>
+      <section class="card summary" aria-live="polite">
+        <div class="donut" id="donut">
+          <div class="hole"><span id="mainLabel"></span><strong id="mainValue"></strong></div>
+        </div>
+        <div class="legend">
+          <div><span class="dot green" id="labelA"></span><strong id="valueA"></strong></div>
+          <div><span class="dot yellow" id="labelB"></span><strong id="valueB"></strong></div>
+        </div>
+        <p id="message"></p>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Balance year by year</h2>
+      <div class="chart" id="chart"></div>
+    </section>
+
+    <section class="card scroll">
+      <table><thead id="head"></thead><tbody id="body"></tbody></table>
+    </section>
+
+    <p class="note">Estimates assume a fixed return. Real market returns vary, and taxes and fees are not included.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
